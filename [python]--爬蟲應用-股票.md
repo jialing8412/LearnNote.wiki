@@ -18,4 +18,4 @@
 * 超簡單用Python預測股價
     > https://www.finlab.tw/%E8%B6%85%E7%B0%A1%E5%96%AE-machine-learning-%E9%A0%90%E6%B8%AC%E8%82%A1%E5%83%B9/
 * Python 股票分析：Stocker 強大的股價預測分析工具 (附完整程式碼)
-  > https://weikaiwei.com/finance/stocker
+  > https://weikaiwei.com/finance/stocker/
