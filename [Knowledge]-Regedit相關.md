@@ -1,4 +1,4 @@
-參考資料
+### 參考資料
 * Regedit 登錄檔結構完整教學
  > https://benit.pixnet.net/blog/post/22260501
 * [MFC]文档字符串、HKEY_CLASSES_ROOT注册表、.reg注册表文件
