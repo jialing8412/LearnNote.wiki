@@ -29,6 +29,17 @@
 
 ***
 
+# pathlib 模組
+* 檔案或目錄路徑
+  > file = Path("檔案或目錄路徑")
+* 檢查路徑是否存在
+  > file.exists()
+* 檢查路徑是否為檔案
+  > file.is_file()
+* 檢查路徑是否為目錄
+  > file.is_dir()
+
+***
 # 參考資料：
 * 【python內建模組- os/shutil】用python大量處理電腦上的檔案
   > https://ithelp.ithome.com.tw/articles/10229950
@@ -38,3 +49,7 @@
   > https://ithelp.ithome.com.tw/articles/10226284
 * Python中shutil模組的學習筆記教程
   > https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/366324/
+* Python 如何檢查檔案或目錄是否已經存在？
+  > https://blog.gtwang.org/programming/python-howto-check-whether-file-folder-exists/
+* pathlib --- 面向对象的文件系统路径
+  > https://docs.python.org/zh-cn/3/library/pathlib.html
