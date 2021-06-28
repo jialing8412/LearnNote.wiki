@@ -18,3 +18,6 @@
   > https://blog.csdn.net/djshichaoren/article/details/79801531
 * 关于可执行文件：确定pyInstaller生成的Python EXE中的应用程序路径
   > https://www.codenong.com/404744/
+
+* 如何使用PyInstaller打包Python代碼為執行檔
+  > https://ithelp.ithome.com.tw/articles/10230557
